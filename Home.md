@@ -1,1 +1,1 @@
-Welcome to the Install-Docker wiki!
+Welcome to the Docker wiki!
